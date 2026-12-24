@@ -1,17 +1,6 @@
-# dynajet
+# Modules
 
-A MIPS to x86-64 dynamic recompiler support both JIT and AOT compilation, built with [xiao](https://github.com/acctress/xiao).
-
-# Building From Source
-
-Clone the repository, then configure and build with the CMake presets:
-
-```sh
-git clone https://github.com/acctress/dynajet.git
-cd dynajet
-cmake --preset clang
-cmake --build --preset clang-debug
-```
+A C++26 modules CMake project template.
 
 Available build presets (all share the `clang` configure preset, Ninja Multi-Config):
 
